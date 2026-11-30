@@ -21,6 +21,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;400;600;700&display=swap" rel="stylesheet">
   <title>Sandesh Patel | Full-Stack Developer & Software Engineer</title>
   <link rel="canonical" href="https://sandesh-portfolio.pages.dev/">
+  <script>
+    const palette = new URLSearchParams(window.location.search).get("palette");
+    if (["teal", "navy", "forest", "burgundy", "amber", "slate", "plum", "copper", "olive", "cyan"].includes(palette)) {
+      document.documentElement.dataset.palette = palette;
+    }
+  </script>
   <link rel="stylesheet" href="all-in-one.css">
   <meta name="google-site-verification" content="nqitHUh908uqMEZdwsWPS-aIUuQuSeO3wPVCeDA7ZlI" />
   <meta name="google-site-verification" content="8d8686369b9d6380" />
@@ -116,7 +122,7 @@
   <section class="hero firstsection">
     <div class="leftsection">
       <div class="status-badge-hero">
-        <span class="status-dot"></span> Available for Freelance & Contract Projects
+        Available for Freelance & Contract Projects
       </div>
       <h1>👋 Hi, I'm <span class="highlight-text">Sandesh Patel</span></h1>
       <p class="hero-role-line">I'm a <span id="element"></span></p>
